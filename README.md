@@ -3,6 +3,12 @@
 A two-player, simultaneous-turn WWII operational wargame on hex maps. The design is in
 [WW2_Hex_Game_Development_Brief.md](WW2_Hex_Game_Development_Brief.md).
 
+![Allied artillery firing over the woods at Groesbeek, in the 3D view](docs/images/artillery-groesbeek.jpg)
+
+| The replay, in 3D | The Market Garden campaign map |
+| --- | --- |
+| ![The game screen during a turn replay](docs/images/full-interface-3d.jpg) | ![The campaign map, looking north past Nijmegen to Arnhem](docs/images/campaign-map.jpg) |
+
 **Status: Stage 5, part 1 (a legible game).**
 
 - One player's computer runs the game host. Both players play in a web browser, each on their own
@@ -128,7 +134,7 @@ provisional playtest values.
 ## Checks
 
 ```sh
-npm test           # 155 tests (Vitest): engine, protocol, host, client narrative and map tools
+npm test           # 207 tests (Vitest): engine, protocol, host, client narrative and map tools
 npm run typecheck  # TypeScript across all packages
 npm run check      # both
 ```
@@ -173,6 +179,21 @@ The tests cover:
 | `tools/map-builder` | Builds georeferenced hex maps and scenarios from open data and research: `npm run build:map`, `npm run build:scenario` |
 | `saves` | Saved matches (created by the host; not in git) |
 | `docs` | [Player's guide](docs/players-guide.md), [connection guide](docs/connection-guide.md), [combat rules](docs/combat-rules.md), [research](docs/research), [Arnhem research](docs/research-arnhem), [Arnhem notes](docs/arnhem-notes.md), [campaign notes](docs/campaign-notes.md), [Stage 5 notes](docs/stage-5-notes.md), [Stage 4 notes](docs/stage-4-notes.md), [Stage 3 notes](docs/stage-3-notes.md), [Stage 2 notes](docs/stage-2-notes.md), [Stage 1 notes](docs/stage-1-notes.md), [scenario format](docs/scenario-format.md), [Europe grid and 3D view](docs/europe-grid.md) |
+
+## Contributing
+
+Fixes, ideas, playtest reports and historical corrections are welcome: see
+[CONTRIBUTING.md](CONTRIBUTING.md).
+
+## Licence and credits
+
+The code and documentation are under the [MIT licence](LICENSE). The historical map data is under
+the [ODbL 1.0](https://opendatacommons.org/licenses/odbl/1-0/), because it is partly derived from
+OpenStreetMap.
+
+Map data © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright); Dutch woodland:
+Staatsbosbeheer, Stichting Bosdata and the Rijksdienst voor het Cultureel Erfgoed; elevation:
+Copernicus. The full credits and terms are in [CREDITS.md](CREDITS.md).
 
 ## Next
 

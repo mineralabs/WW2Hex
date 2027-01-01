@@ -7,6 +7,7 @@ import type { ConnectionStatus } from './net/connection.ts';
 import { forgetSeat, savedSeats } from './net/seats.ts';
 import { GunParkView } from './GunParkView.tsx';
 import { ThemeToggle } from './ThemeToggle.tsx';
+import { MapCredits } from './MapCredits.tsx';
 import { InviteLinks } from './panels.tsx';
 
 export function Lobby(props: {
@@ -259,6 +260,9 @@ export function Lobby(props: {
           player’s guide
         </a>
         .
+        <p>
+          <MapCredits />
+        </p>
       </footer>
     </div>
   );

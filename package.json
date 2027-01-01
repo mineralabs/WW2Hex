@@ -1,6 +1,7 @@
 {
   "name": "ww2hex",
   "private": true,
+  "license": "MIT",
   "description": "Two-player simultaneous-turn WWII hex wargame (Stage 4 prototype)",
   "type": "module",
   "workspaces": [

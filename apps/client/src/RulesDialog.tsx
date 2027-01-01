@@ -1,5 +1,6 @@
 import type { Rules } from '@ww2hex/engine';
 import { useEffect } from 'react';
+import { MapCredits } from './MapCredits.tsx';
 import { READINESS } from './map/style.ts';
 
 /**
@@ -278,6 +279,10 @@ export function RulesDialog({ rules, onClose }: { rules: Rules; onClose: () => v
             <li>Dashed outline: a contact no longer seen. Colours: US olive, British khaki, German grey.</li>
           </ul>
         </section>
+
+        <p className="muted small">
+          <MapCredits />
+        </p>
 
         <button className="primary" onClick={onClose}>
           Close
